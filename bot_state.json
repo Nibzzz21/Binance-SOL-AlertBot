@@ -25,12 +25,12 @@
     "ETH_USDT_USDT": {
         "status": "TRACKING",
         "last_trend": "BULLISH",
-        "key_level": 1693.83
+        "key_level": 1707.89
     },
     "SOL_USDT_USDT": {
-        "status": "IN_TRADE",
+        "status": "TRACKING",
         "last_trend": "BULLISH",
-        "key_level": 72.88
+        "key_level": 73.53
     },
     "ZEC_USDT_USDT": {
         "status": "TRACKING",
