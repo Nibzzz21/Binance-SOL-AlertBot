@@ -30,12 +30,12 @@
     "SOL_USDT_USDT": {
         "status": "TRACKING",
         "last_trend": "BULLISH",
-        "key_level": 72.11
+        "key_level": 72.18
     },
     "ZEC_USDT_USDT": {
         "status": "TRACKING",
         "last_trend": "BULLISH",
-        "key_level": 793.14
+        "key_level": 794.05
     },
     "ONDO_USDT_USDT": {
         "status": "IN_TRADE",
