@@ -33,7 +33,7 @@
         "key_level": 68.28
     },
     "ZEC_USDT_USDT": {
-        "status": "IN_TRADE",
+        "status": "TRACKING",
         "last_trend": "BEARISH",
         "key_level": 929.0
     },
