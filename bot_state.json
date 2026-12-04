@@ -28,7 +28,7 @@
         "key_level": 1565.46
     },
     "SOL_USDT_USDT": {
-        "status": "IN_TRADE",
+        "status": "TRACKING",
         "last_trend": "BEARISH",
         "key_level": 68.28
     },
@@ -38,7 +38,7 @@
         "key_level": 929.0
     },
     "ONDO_USDT_USDT": {
-        "status": "IN_TRADE",
+        "status": "TRACKING",
         "last_trend": "BEARISH",
         "key_level": 0.2652
     },
