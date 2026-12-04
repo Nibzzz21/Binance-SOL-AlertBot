@@ -23,14 +23,14 @@
         "key_level": 0.0
     },
     "ETH_USDT_USDT": {
-        "status": "IN_TRADE",
+        "status": "TRACKING",
         "last_trend": "BEARISH",
         "key_level": 1650.92
     },
     "SOL_USDT_USDT": {
-        "status": "IN_TRADE",
-        "last_trend": "NEUTRAL",
-        "key_level": 0.0
+        "status": "TRACKING",
+        "last_trend": "BULLISH",
+        "key_level": 68.67
     },
     "ZEC_USDT_USDT": {
         "status": "IN_TRADE",
