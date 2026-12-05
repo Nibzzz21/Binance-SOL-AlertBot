@@ -28,12 +28,12 @@
         "key_level": 1563.62
     },
     "SOL_USDT_USDT": {
-        "status": "IN_TRADE",
-        "last_trend": "BEARISH",
-        "key_level": 64.78
+        "status": "TRACKING",
+        "last_trend": "NEUTRAL",
+        "key_level": 0.0
     },
     "ZEC_USDT_USDT": {
-        "status": "IN_TRADE",
+        "status": "TRACKING",
         "last_trend": "BEARISH",
         "key_level": 952.99
     },
