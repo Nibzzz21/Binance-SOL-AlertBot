@@ -25,7 +25,7 @@
     "ETH_USDT_USDT": {
         "status": "TRACKING",
         "last_trend": "BULLISH",
-        "key_level": 1356.65
+        "key_level": 1393.33
     },
     "SOL_USDT_USDT": {
         "status": "IN_TRADE",
@@ -40,11 +40,11 @@
     "ONDO_USDT_USDT": {
         "status": "TRACKING",
         "last_trend": "BULLISH",
-        "key_level": 0.2135
+        "key_level": 0.2214
     },
     "BNB_USDT_USDT": {
         "status": "TRACKING",
         "last_trend": "BULLISH",
-        "key_level": 418.95
+        "key_level": 434.67
     }
 }
