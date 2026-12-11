@@ -30,7 +30,7 @@
     "SOL_USDT_USDT": {
         "status": "TRACKING",
         "last_trend": "BEARISH",
-        "key_level": 57.33
+        "key_level": 57.15
     },
     "ZEC_USDT_USDT": {
         "status": "TRACKING",
@@ -38,13 +38,13 @@
         "key_level": 0.0
     },
     "ONDO_USDT_USDT": {
-        "status": "IN_TRADE",
+        "status": "TRACKING",
         "last_trend": "BEARISH",
         "key_level": 0.2185
     },
     "BNB_USDT_USDT": {
         "status": "TRACKING",
-        "last_trend": "BEARISH",
-        "key_level": 442.59
+        "last_trend": "NEUTRAL",
+        "key_level": 0.0
     }
 }
