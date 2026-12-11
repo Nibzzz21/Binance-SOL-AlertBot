@@ -20,12 +20,12 @@
     "BTC_USDT_USDT": {
         "status": "TRACKING",
         "last_trend": "BEARISH",
-        "key_level": 47469.1
+        "key_level": 47000.0
     },
     "ETH_USDT_USDT": {
         "status": "TRACKING",
         "last_trend": "BEARISH",
-        "key_level": 1465.49
+        "key_level": 1459.95
     },
     "SOL_USDT_USDT": {
         "status": "TRACKING",
