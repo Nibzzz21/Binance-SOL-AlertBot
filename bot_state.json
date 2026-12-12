@@ -25,7 +25,7 @@
     "ETH_USDT_USDT": {
         "status": "IN_TRADE",
         "last_trend": "BULLISH",
-        "key_level": 1457.09
+        "key_level": 1460.01
     },
     "SOL_USDT_USDT": {
         "status": "IN_TRADE",
@@ -45,6 +45,6 @@
     "BNB_USDT_USDT": {
         "status": "IN_TRADE",
         "last_trend": "BULLISH",
-        "key_level": 447.67
+        "key_level": 448.74
     }
 }
