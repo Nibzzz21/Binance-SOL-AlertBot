@@ -18,14 +18,14 @@
         "status": "TRACKING"
     },
     "BTC_USDT_USDT": {
-        "status": "TRACKING",
-        "last_trend": "BULLISH",
-        "key_level": 47885.2
+        "status": "IN_TRADE",
+        "last_trend": "NEUTRAL",
+        "key_level": 0.0
     },
     "ETH_USDT_USDT": {
-        "status": "TRACKING",
-        "last_trend": "BULLISH",
-        "key_level": 1469.34
+        "status": "IN_TRADE",
+        "last_trend": "NEUTRAL",
+        "key_level": 0.0
     },
     "SOL_USDT_USDT": {
         "status": "TRACKING",
@@ -44,7 +44,7 @@
     },
     "BNB_USDT_USDT": {
         "status": "TRACKING",
-        "last_trend": "BULLISH",
-        "key_level": 452.59
+        "last_trend": "NEUTRAL",
+        "key_level": 0.0
     }
 }
