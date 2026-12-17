@@ -33,7 +33,7 @@
         "key_level": 53.98
     },
     "ZEC_USDT_USDT": {
-        "status": "IN_TRADE",
+        "status": "TRACKING",
         "last_trend": "BULLISH",
         "key_level": 658.66
     },
