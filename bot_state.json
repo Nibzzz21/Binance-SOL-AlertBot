@@ -24,27 +24,27 @@
     },
     "ETH_USDT_USDT": {
         "status": "TRACKING",
-        "last_trend": "BEARISH",
-        "key_level": 1430.94
-    },
-    "SOL_USDT_USDT": {
-        "status": "TRACKING",
-        "last_trend": "BEARISH",
-        "key_level": 55.71
-    },
-    "ZEC_USDT_USDT": {
-        "status": "TRACKING",
-        "last_trend": "BEARISH",
-        "key_level": 670.42
-    },
-    "ONDO_USDT_USDT": {
-        "status": "IN_TRADE",
         "last_trend": "NEUTRAL",
         "key_level": 0.0
     },
+    "SOL_USDT_USDT": {
+        "status": "TRACKING",
+        "last_trend": "NEUTRAL",
+        "key_level": 0.0
+    },
+    "ZEC_USDT_USDT": {
+        "status": "TRACKING",
+        "last_trend": "NEUTRAL",
+        "key_level": 0.0
+    },
+    "ONDO_USDT_USDT": {
+        "status": "IN_TRADE",
+        "last_trend": "BEARISH",
+        "key_level": 0.2084
+    },
     "BNB_USDT_USDT": {
         "status": "TRACKING",
-        "last_trend": "BEARISH",
-        "key_level": 440.9
+        "last_trend": "NEUTRAL",
+        "key_level": 0.0
     }
 }
