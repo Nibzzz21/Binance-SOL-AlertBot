@@ -20,7 +20,7 @@
     "BTC_USDT_USDT": {
         "status": "TRACKING",
         "last_trend": "BULLISH",
-        "key_level": 45521.4
+        "key_level": 46635.8
     },
     "ETH_USDT_USDT": {
         "status": "TRACKING",
@@ -30,21 +30,21 @@
     "SOL_USDT_USDT": {
         "status": "TRACKING",
         "last_trend": "BULLISH",
-        "key_level": 57.51
+        "key_level": 59.22
     },
     "ZEC_USDT_USDT": {
-        "status": "TRACKING",
+        "status": "IN_TRADE",
         "last_trend": "BULLISH",
         "key_level": 676.06
     },
     "ONDO_USDT_USDT": {
-        "status": "TRACKING",
+        "status": "IN_TRADE",
         "last_trend": "BULLISH",
-        "key_level": 0.2135
+        "key_level": 0.2219
     },
     "BNB_USDT_USDT": {
         "status": "TRACKING",
         "last_trend": "BULLISH",
-        "key_level": 441.91
+        "key_level": 449.18
     }
 }
