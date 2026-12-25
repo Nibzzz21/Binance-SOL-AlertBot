@@ -28,7 +28,7 @@
         "key_level": 1564.04
     },
     "SOL_USDT_USDT": {
-        "status": "IN_TRADE",
+        "status": "TRACKING",
         "last_trend": "BULLISH",
         "key_level": 61.24
     },
@@ -43,7 +43,7 @@
         "key_level": 0.1642
     },
     "BNB_USDT_USDT": {
-        "status": "IN_TRADE",
+        "status": "TRACKING",
         "last_trend": "BULLISH",
         "key_level": 464.39
     }
