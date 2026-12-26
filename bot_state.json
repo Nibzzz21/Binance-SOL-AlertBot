@@ -19,8 +19,8 @@
     },
     "BTC_USDT_USDT": {
         "status": "IN_TRADE",
-        "last_trend": "BULLISH",
-        "key_level": 49278.1
+        "last_trend": "NEUTRAL",
+        "key_level": 0.0
     },
     "ETH_USDT_USDT": {
         "status": "IN_TRADE",
@@ -35,7 +35,7 @@
     "ZEC_USDT_USDT": {
         "status": "TRACKING",
         "last_trend": "BULLISH",
-        "key_level": 796.58
+        "key_level": 800.83
     },
     "ONDO_USDT_USDT": {
         "status": "TRACKING",
