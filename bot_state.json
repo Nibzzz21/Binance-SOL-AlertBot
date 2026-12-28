@@ -23,7 +23,7 @@
         "key_level": 48272.9
     },
     "ETH_USDT_USDT": {
-        "status": "IN_TRADE",
+        "status": "TRACKING",
         "last_trend": "BULLISH",
         "key_level": 1531.44
     },
